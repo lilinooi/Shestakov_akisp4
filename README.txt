@@ -33,8 +33,8 @@ make
 make run ARGS="4 -50 50"	матрица 4x4, случайные числа от -50 до 50
 
 Параметры make:
-INPUT=random|console|file    способ ввода матрицы (по умолчанию random)
-SYNTAX=intel|att             ассемблерный модуль (по умолчанию intel)
+INPUT=random|console|file    способ ввода матрицы, по умолчанию random
+SYNTAX=intel|att             ассемблерный модуль, по умолчанию intel
 DEBUG=0|1                    отладочные сообщения
 ARGS="..."                   аргументы программы для make run
 
