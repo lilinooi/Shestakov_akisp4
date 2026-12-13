@@ -1,0 +1,6 @@
+bin/
+*.o
+*.d
+*.exe
+part1/lab1_intel
+part1/lab1_att
